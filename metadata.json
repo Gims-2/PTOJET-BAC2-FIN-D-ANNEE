@@ -1,0 +1,6 @@
+{
+  "name": "Plateforme de Ressources Académiques UPL",
+  "description": "Plateforme de partage et d'organisation de ressources académiques (cours, PDF) pour l'Université Protestante de Lubumbashi (UPL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Empêcher le listing des répertoires pour la sécurité
+Options -Indexes
+
+# Ne pas réécrire pour les fichiers et dossiers réels existants (CSS, images, JS, pdfs)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Réécrire toutes les autres requêtes vers index.php?route=$1
+RewriteRule ^(.*)$ index.php?route=$1 [QSA,L]
